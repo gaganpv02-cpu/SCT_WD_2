@@ -1,10 +1,47 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <link rel="stylesheet" href="style.css">
     <title>CALCULATER</title>
 </head>
 
 <body>
     
+     <main class="calc">
+        <section class="screen">
+            <div class="tape" id="tape"></div>
+            <output class="readout" id="readout">0</output>
+            <div class="status" id="status"></div>
+        </section>
+
+        <div class="keys" id="keys">
+            <button class="key fn" data-key="clear">AC</button>
+            <button class="key fn" data-key="backspace">⌫</button>
+            <button class="key fn" data-key="(">(</button>
+            <button class="key fn" data-key=")">)</button>
+
+            <button class="key" data-key="7">7</button>
+            <button class="key" data-key="8">8</button>
+            <button class="key" data-key="9">9</button>
+            <button class="key op" data-key="/">%</button>
+
+            <button class="key" data-key="4">4</button>
+            <button class="key" data-key="5">5</button>
+            <button class="key" data-key="6">6</button>
+            <button class="key op" data-key="*">x</button>
+
+            <button class="key" data-key="1">1</button>
+            <button class="key" data-key="2">2</button>
+            <button class="key" data-key="3">3</button>
+            <button class="key op" data-key="-">-</button>
+
+            <button class="key zero" data-key="0">0</button>
+            <button class="key" data-key=".">.</button>
+            <button class="key eq" data-key="enter">=</button>
+            <button class="key op" data-key="+">+</button>
+        </div>
+     </main>
+     
+     <script src="parser.js"></script>
 </body>
 </html>
